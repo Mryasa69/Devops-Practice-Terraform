@@ -1,0 +1,14 @@
+# Terraform state and local data
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Local SSH/private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+dovekey
+testkey
